@@ -1,0 +1,17 @@
+{
+    "name": "tu_usuario/controlador-almacenamiento",
+    "description": "Prueba técnica de controlador de almacenamiento seguro.",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Waldir De La Cruz",
+            "email": "waldo17@live.com"
+        }
+    ],
+    "require": {}
+}

@@ -1,0 +1,11 @@
+Options -Indexes
+
+<Files ".env">
+    Require all denied
+</Files>
+<Files "composer.json">
+    Require all denied
+</Files>
+<Files "schema.sql">
+    Require all denied
+</Files>
